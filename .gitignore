@@ -1,0 +1,11 @@
+# Defense in depth; release from an inspected allowlist.
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+private/
+personalized/
+backups/
+receipts/
+__pycache__/
