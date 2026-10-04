@@ -6,6 +6,7 @@ Project: Portable Second Brain. Repository name: `portable-second-brain`. Use th
 
 - [ ] Confirm the audience, first-use outcome, scope, and examples with the owner.
 - [ ] Review setup with a person unfamiliar with it: connect one disposable or backed-up project, complete a bounded task, and resume from saved context. Record the result and limitations privately.
+- [ ] Run [the platform check](PLATFORM_CHECK.md) for each environment claimed as tested. Record macOS, native Windows, and WSL separately, including tool/version and fresh-session results. Leave unavailable environments pending; path review or emulation is not a native pass.
 - [ ] Distinguish an independent human review from assistant-run fictional trials, structural checks, and installation dry runs. Do not claim a check passed without its evidence.
 
 For an **experimental preview**, the owner may explicitly approve publication with independent-human validation still pending, provided README discloses that limitation. Record that acceptance before publishing. A general direction to prepare a package does not supply it. Complete independent-user review before claiming usability validation or readiness for broader adoption.

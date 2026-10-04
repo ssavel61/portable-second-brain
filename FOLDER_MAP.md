@@ -17,6 +17,8 @@ employer-approved-root/    job/client information under their controls
 
 Something you build for yourself is personal. Resume and career development material belongs in Work-and-Career. Current employer/client confidential work stays in the employer/client-approved environment, even when the method used is portable.
 
+The roles above are the same on Mac and Windows. Map them to the verified paths for each device using [the setup examples](SETUP.md). A Windows `C:\...` path, a Mac `/Users/...` path, and a WSL `/home/...` path name different filesystem locations; the shared architecture does not translate or synchronize them automatically.
+
 ## File routing
 
 | Item | Destination |

@@ -8,6 +8,8 @@ Repository name: `portable-second-brain`.
 
 Bounded Codex and Claude trials exercised current-source selection, local drafting, and fresh pickup from saved files. The trials exposed unsourced instructions in initial drafts; a project-specific evidence clarification corrected that failure in the retests. Installation/link checks and entrypoint rollback were also checked. These were assistant-run checks in configured environments, not independent-user validation. Independent human first-use testing and demonstrated benefit in normal work remain open.
 
+The file architecture is intended for macOS and Windows, with optional WSL use. [Setup](SETUP.md) includes platform-specific path examples; [the shared verification procedure](PLATFORM_CHECK.md) defines what to check on each environment. A bounded macOS trial on October 4, 2026 verified separate brain/project paths containing spaces, local drafting in Codex, and fresh file-based pickup in Claude Code after clarifying the example entrypoint. Native Windows and WSL validation remain pending. Do not treat platform-neutral files as proof of tool behavior on every OS.
+
 The first useful outcome: resume one project in a new session, identify the authoritative next action, and file its output without mixing personal and career material.
 
 ## Start with one real project
@@ -22,6 +24,7 @@ The first useful outcome: resume one project in a new session, identify the auth
 
 | Need | Read |
 | --- | --- |
+| Mac / Windows setup and fresh-session check | [Platform check](PLATFORM_CHECK.md) |
 | Where files belong, local versus synced | [Folder map](FOLDER_MAP.md) |
 | Shared judgment and authority | [Rules](brain/RULES.md) |
 | Start, execute, close, and learn | [Methods](brain/METHODS.md) |
