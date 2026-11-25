@@ -32,6 +32,6 @@ A handoff summarizes and points to authority. A newer verified project decision 
 
 ## Minimum useful implementation
 
-Start with shared rules, one project entrypoint, and one current-state record. Reuse an existing tracker instead of creating another. Add a separate handoff only when continuity needs it; add a method only when a real workflow needs it. Skills are optional packaging for mature repeatable methods, not a requirement for every folder.
+Start with shared rules, one project entrypoint (the instruction file a tool reads first), and one current-state record. Other terms are in the [glossary](GLOSSARY.md). Reuse an existing tracker instead of creating another. Add a separate handoff only when continuity needs it; add a method only when a real workflow needs it. Skills are optional packaging for mature repeatable methods, not a requirement for every folder.
 
 Instructions aid consistent behavior but do not enforce access controls or guarantee that a model will follow them. Verify source discovery and observable task behavior in each tool and context you actually use.

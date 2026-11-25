@@ -17,7 +17,7 @@ employer-approved-root/    job/client information under their controls
 
 Something you build for yourself is personal. Resume and career development material belongs in Work-and-Career. Current employer/client confidential work stays in the employer/client-approved environment, even when the method used is portable.
 
-The roles above are the same on Mac and Windows. Map them to the verified paths for each device using [the setup examples](SETUP.md). A Windows `C:\...` path, a Mac `/Users/...` path, and a WSL `/home/...` path name different filesystem locations; the shared architecture does not translate or synchronize them automatically.
+The roles above are the same on Mac and Windows. Map them to the verified paths for each device using [the setup examples](../SETUP.md). A Windows `C:\...` path, a Mac `/Users/...` path, and a WSL `/home/...` path name different filesystem locations; the shared architecture does not translate or synchronize them automatically.
 
 ## File routing
 
@@ -34,4 +34,4 @@ The roles above are the same on Mac and Windows. Map them to the verified paths 
 
 An export is not the canonical source just because it is newer. A cloud shortcut or pointer is not a backup of its target. A local path may be synced; check the actual sync configuration and availability before labeling it local-only. Sync is not an independent backup and deletions can propagate.
 
-Record each real project's source location, purpose, owner, sync status, and confidentiality in a private index. Do not add private links to this template repository. Use [the move plan](templates/MOVE_BATCH.md) for an exact approved batch, including original paths, verified recovery, collisions, and rollback.
+Record each real project's source location, purpose, owner, sync status, and confidentiality in a private index. Do not add private links to this repository. Use [the move plan](../templates/MOVE_BATCH.md) for an exact approved batch, including original paths, verified recovery, collisions, and rollback.
