@@ -46,7 +46,7 @@ The shared rules folder holds how you work. Each project keeps its own facts. Th
 
 ## See it work
 
-This is a worked illustration built from the example files in [examples/pocket-garden](examples/pocket-garden/README.md) and its [walkthrough](examples/pocket-garden/WALKTHROUGH.md). The project is fictional. The left-hand column is the walkthrough's fictional observation of a session that followed the stale handoff. The right-hand column is what the walkthrough says a session should do. Neither column is a record of a real session. A captured session transcript is not included in this repository.
+A worked illustration built from the fictional [Pocket Garden example](examples/pocket-garden/README.md) and its [walkthrough](examples/pocket-garden/WALKTHROUGH.md). It shows what the files tell a session to do; it is not a recorded session, and no session transcript is included in this repository.
 
 The request is the same in both columns: "Resume PG-01 from the handoff."
 
@@ -109,7 +109,11 @@ Using `AGENTS.md` or `CLAUDE.md` together with a memory folder is common practic
 
 ## Status and evidence
 
-Status: experimental. Bounded trials in Codex and Claude Code, run by AI assistants in configured environments, exercised choosing the current source, local drafting and fresh pickup from saved files. The first drafts in those trials contained unsourced instructions, and a project-specific clarification about evidence corrected that in the retests. Installation checks, link checks and restoring the original project instruction file were also checked. One bounded macOS trial on October 4, 2026 verified separate shared-rules and project paths containing spaces, local drafting in Codex and fresh file-based pickup in Claude Code after the example's instruction file was clarified. No independent person has tested first use, benefit in normal work has not been demonstrated, and native Windows and WSL are not tested.
+Status: experimental.
+
+- **Tried:** AI assistants ran bounded trials in Codex and Claude Code, in configured environments. They covered choosing the current source, local drafting, and fresh pickup from saved files, plus installation, link checks and restoring a project's original instruction file. One macOS trial on October 4, 2026 also covered paths containing spaces, drafting in Codex and file-based pickup in Claude Code.
+- **Found and corrected:** first drafts in those trials contained unsourced instructions. A clarification about evidence in the example's instruction file corrected that in the retests.
+- **Not done:** no independent person has tested first use, benefit in normal work has not been demonstrated, and native Windows and WSL are not tested.
 
 ## How this was built
 
