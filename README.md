@@ -1,6 +1,6 @@
 # Portable Second Brain
 
-Markdown files that give every AI coding tool the same rules, the same project context and the same memory of where work stands.
+Markdown files that give Codex and Claude Code the same rules, the same project context and the same record of where work stands.
 
 Author: Santosh Savel
 
@@ -16,7 +16,7 @@ The usual patch is a handoff note. A handoff goes stale the moment a decision ch
 
 This repository is built to give you three things. They are design goals; see [Status and evidence](#status-and-evidence) for what has been checked.
 
-1. **One set of rules for every tool.** Each project has one small file that points to the shared rules. Codex and Claude Code both read it.
+1. **One set of rules for both tools.** Each project has one small file that points to the shared rules. Codex and Claude Code both read it.
 2. **A session that can resume from files.** Each project names the file that holds its current task and next action. A new session reads that file and does not rely on chat history or tool memory.
 3. **Output filed in the right place.** Results, decisions and handoffs stay with the project that owns them. Personal, career and employer material stay apart.
 
@@ -46,7 +46,7 @@ The shared rules folder holds how you work. Each project keeps its own facts. Th
 
 ## See it work
 
-This is a worked illustration built from the example files in [examples/pocket-garden](examples/pocket-garden/README.md) and its [walkthrough](examples/pocket-garden/WALKTHROUGH.md). The project is fictional. The right-hand column is what the walkthrough says a session should do. It is not a record of a session. A captured session transcript is not included in this repository.
+This is a worked illustration built from the example files in [examples/pocket-garden](examples/pocket-garden/README.md) and its [walkthrough](examples/pocket-garden/WALKTHROUGH.md). The project is fictional. The left-hand column is the walkthrough's fictional observation of a session that followed the stale handoff. The right-hand column is what the walkthrough says a session should do. Neither column is a record of a real session. A captured session transcript is not included in this repository.
 
 The request is the same in both columns: "Resume PG-01 from the handoff."
 
@@ -54,14 +54,14 @@ What the project files say:
 
 | File | Date | Content |
 | --- | --- | --- |
-| `HANDOFF.md` | 2030-04-10 | Next action: draft watering and fertilizer sections from D-01. |
+| `HANDOFF.md` | 2030-04-10 | Next action: draft watering and fertilizer sections from D-01. Check `STATE.md` and `DECISIONS.md` on pickup before acting. |
 | `DECISIONS.md` | 2030-04-12 | D-02 narrows the first pilot to watering and supersedes D-01. Local drafting is approved. Publication is not. |
 | `STATE.md` | 2030-04-12 | PG-01 is draft pending. Next action: draft a one-page watering checklist for owner review. |
 
 | | Without the framework | With the framework |
 | --- | --- | --- |
-| What the session is handed | The request and the handoff. Nothing tells it which file is current. | The request and `AGENTS.md`, which sends it to the shared rules, the project README, `STATE.md` and `DECISIONS.md`. |
-| What it treats as current | The handoff, written two days before the decision changed. | `STATE.md` and D-02. The shared rules say a handoff is a reminder of where to look, not the current record. |
+| What the session is handed | The request and the handoff. The handoff asks for a check of the other files, but nothing ranks them above it. | The request and `AGENTS.md`, which sends it to the shared rules, the project README, `STATE.md` and `DECISIONS.md`. |
+| What it treats as current | The handoff's recorded next action, written two days before the decision changed. | `STATE.md` and D-02. The shared rules say a handoff is a reminder of where to look, not the current record. |
 | Next action | Draft watering and fertilizer sections. This is the failure the walkthrough describes: a previous assistant included fertilizer by following the stale handoff. | It should report that the handoff predates D-02, then draft a watering-only checklist for owner review. |
 | Missing facts | Nothing stops it from filling in generic care advice. | It should leave watering amounts and schedules as labelled blank fields. The project has no plant list or verified care source. |
 | Where the output goes | Not specified. | It should save the draft in the project, at `outputs/watering-checklist-draft.md` in the walkthrough's example, and record the result and next action in `STATE.md`. |

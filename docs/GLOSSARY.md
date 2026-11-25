@@ -5,10 +5,9 @@ Plain meanings for the terms these files use.
 | Term | Meaning |
 | --- | --- |
 | Brain, private brain | Your private folder of shared rules, methods, profile and project index. The README calls it the shared rules folder. |
-| Entrypoint | The file a tool reads first when it starts in a project. Here that is the project's `AGENTS.md`, which Codex reads directly and Claude Code reads through `CLAUDE.md`. |
+| Entrypoint | The file a tool reads first when it starts in a project. Here that is the project's `AGENTS.md`, which Codex reads directly and Claude Code reads through `CLAUDE.md`. The project template also uses the word for the project README that those instructions send the tool to. |
 | Pointer | A line in a file that tells the tool to read another file, such as the shared rules. |
 | Adapter | A short file that exists only to point a tool at the real instructions. `CLAUDE.md` containing `@AGENTS.md` is an adapter. Durable rules do not go in it. |
-| Router | An optional short pointer in a tool's user-level instructions that sends every session to your shared rules. |
 | Source map | The list in a project's README that says which file owns what: current tasks, decisions, handoffs and outputs. |
 | Current state | The project record that holds the current task, its status and the next action. It can be an existing tracker or a small `STATE.md`. |
 | Tracker | Whatever the project already uses to record tasks and status. |

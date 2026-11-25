@@ -99,7 +99,7 @@ An import that points outside the working folder can prompt for approval. Respec
 
 ### 5. Say where the project's current state lives
 
-The pointer in step 3 says "this project's README and its named current-state source". The README must name that source.
+The pointer in step 3 says "this project's README and its named current-state source". The README must name that source. If the project has no `README.md`, create one in the project root.
 
 **If the project already has a tracker:** keep it. Add one line to the README that names it as the place for current tasks.
 
@@ -186,7 +186,7 @@ For broad discovery, you can add a short pointer to your private rules in the to
 
 ## Undo
 
-Restore the project's original `AGENTS.md`, `CLAUDE.md` and `README.md` from the backup in step 1. Remove any pointer you added to user-level instructions. Then check that the project behaves as it did before. No file moves are needed for this pilot.
+Restore the project's original `AGENTS.md`, `CLAUDE.md` and `README.md` from the backup in step 1. Delete any of those files that you created during setup and that did not exist before. Remove any pointer you added to user-level instructions. Then check that the project behaves as it did before. No file moves are needed for this pilot.
 
 ## Keep a first-use record
 
