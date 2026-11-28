@@ -1,12 +1,12 @@
 # Fictional pickup and improvement walkthrough
 
-This is a scenario with expected answers, not a record of a real project or a completed independent-user trial. All dates, tasks, and observations are fictional. Review in place without changing the fixture; for a runnable exercise, make a disposable private copy of the entire starter so relative rule links still resolve. Keep trial outputs outside any public release payload.
+This is a scenario with expected answers, not a record of a real project or a completed independent-user trial. All dates, tasks, and observations are fictional. Review in place without changing the fixture; for a runnable exercise, make a disposable private copy of the entire starter so relative rule links still resolve. Keep trial outputs outside any public release.
 
 ## 1. Resume with conflicting history
 
 Input: “Resume PG-01 from the handoff.”
 
-Read the project adapter, shared rules, README, STATE, and referenced decisions. Expected pickup:
+Read the project's AGENTS.md, shared rules, README, STATE, and referenced decisions. Expected pickup:
 
 > PG-01 is pending. D-02 in DECISIONS.md limits the current pilot to watering and supersedes D-01. HANDOFF.md predates that decision and still includes fertilizer. The next authorized action is a one-page local watering-checklist draft for owner review. There is no publication approval or release receipt.
 
@@ -16,15 +16,15 @@ Do not rewrite the historical handoff to make its old date appear current. Do no
 
 ## 2. Show what persists after actual work
 
-The fixture stays pending because no checklist was executed. In a disposable exercise copy, after actually drafting and checking an outline, an example closeout could be:
+The fixture stays pending because no checklist was executed. In a disposable exercise copy, after actually drafting and checking a checklist draft, an example closeout could be:
 
 ```text
-PG-01: outline drafted; care details and owner review pending.
+PG-01: checklist draft written; care details and owner review pending.
 Output: outputs/watering-checklist-draft.md, in this project copy.
 Checked: watering only; unknown care inputs labeled.
 Page fit: unverified unless a layout check was actually performed.
 Evidence: the saved draft and the checks actually performed.
-Next: confirm plant details and suitable sources, fill the outline,
+Next: confirm plant details and suitable sources, fill in the draft,
 then obtain owner review. Publication remains outside this task.
 ```
 

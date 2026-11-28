@@ -6,8 +6,8 @@ Check only active project index entries, changed rules, current handoffs, and le
 
 If context is wrong, correct the owning source first, then dependent summaries. Mark superseded guidance clearly. Do not fix a stale project fact by adding it to global memory.
 
-Before altering routers or moving folders, retain the original file and path map. Restore from that recovery if discovery fails. Verify the restored file and the next fresh session; existence alone is not proof of recovery.
+Before altering pointer files or moving folders, retain the original file and path map. Restore from that recovery if discovery fails. Verify the restored file and the next fresh session; existence alone is not proof of recovery.
 
 An app-managed output directory may be referenced by the app even when it looks disposable. Leave it in place until dependencies and a supported cleanup path are understood. Defer active media jobs, repositories with concurrent changes, and unclassified downloads.
 
-A method earns its upkeep when it reduces a recurring failure or improves a useful outcome. Retire redundant procedures and empty scaffolding. No automatic lesson promotion, broad background indexing, or recurring AI calls are required by this starter.
+A method earns its upkeep when it reduces a recurring failure or improves a useful outcome. Retire redundant procedures and empty scaffolding. No automatic lesson promotion, broad background indexing, or recurring AI calls are required by this repository.
